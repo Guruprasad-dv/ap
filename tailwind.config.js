@@ -1,0 +1,75 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        maroon: {
+          50: '#fdf2f4',
+          100: '#fbe6ea',
+          200: '#f5cfd6',
+          300: '#eca8b6',
+          400: '#df788e',
+          500: '#cd4b69',
+          600: '#b32d50',
+          700: '#942041',
+          800: '#721531',
+          900: '#580F24',
+          950: '#350613',
+        },
+        gold: {
+          50: '#fefaf0',
+          100: '#fdf2d6',
+          200: '#fae3ab',
+          300: '#f6cd74',
+          400: '#f1b03c',
+          500: '#D4AF37',
+          600: '#B8860B',
+          700: '#946509',
+          800: '#784e0f',
+          900: '#644012',
+        },
+        leaf: {
+          50: '#f1f8f2',
+          100: '#deeee0',
+          200: '#bedec2',
+          300: '#91c699',
+          400: '#5fa76b',
+          500: '#3d894b',
+          600: '#2E6F40',
+          700: '#245733',
+          800: '#1e462a',
+          900: '#193a24',
+        },
+        cream: {
+          50: '#FFFCF5',
+          100: '#FDF6E7',
+          200: '#F9EBD0',
+          300: '#F2DAB0',
+          400: '#E5BF81',
+        },
+        brown: {
+          700: '#5C3A21',
+          800: '#422816',
+          900: '#2C1810',
+          950: '#1A0D08',
+        },
+      },
+      fontFamily: {
+        display: ['"Cormorant Garamond"', '"Playfair Display"', '"Noto Sans Kannada"', 'serif'],
+        sans: ['"Plus Jakarta Sans"', '"Noto Sans Kannada"', 'system-ui', 'sans-serif'],
+        kannada: ['"Noto Sans Kannada"', '"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      backgroundImage: {
+        'temple-pattern': "radial-gradient(circle at 2px 2px, rgba(212, 175, 55, 0.14) 1px, transparent 0)",
+        'gold-gradient': 'linear-gradient(135deg, #F6CD74 0%, #D4AF37 45%, #946509 100%)',
+        'maroon-gradient': 'linear-gradient(135deg, #721531 0%, #580F24 55%, #350613 100%)',
+      },
+      boxShadow: {
+        'gold-glow': '0 0 30px rgba(212, 175, 55, 0.28)',
+        'royal': '0 20px 50px -12px rgba(44, 24, 16, 0.25)',
+      },
+    },
+  },
+  plugins: [],
+};
